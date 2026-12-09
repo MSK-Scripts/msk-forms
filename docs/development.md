@@ -41,7 +41,7 @@ msk-forms/
 
 ## Local development
 
-You need Node.js 24 or newer, pnpm 12 (`corepack enable`) and Docker.
+You need Node.js 26 (24 or newer works), pnpm 12 (`npm install -g pnpm@12`) and Docker.
 
 ```bash
 pnpm install

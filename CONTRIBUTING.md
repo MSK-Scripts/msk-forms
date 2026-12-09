@@ -9,7 +9,7 @@ to the project.
 
 ## Requirements
 
-- **Node.js ≥ 24** and **pnpm ≥ 11** (`corepack enable`)
+- **Node.js 26** (≥ 24 works) and **pnpm ≥ 11** (`npm install -g pnpm@12`)
 - **Docker** (for local infrastructure: Postgres, Redis, MinIO)
 
 ## Local setup
