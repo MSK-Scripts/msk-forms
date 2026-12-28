@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1197.0",
-    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/archivo": "^6.0.0",
     "@fontsource-variable/source-sans-3": "^5.3.2",
     "@msk-forms/db": "workspace:*",
     "@msk-forms/shared": "workspace:*",
