@@ -4,7 +4,7 @@
 export const privacy = {
   en: `# Privacy Policy
 
-*Last updated: October 2026*
+*Last updated: January 2027*
 
 ## Privacy at a Glance
 
@@ -32,7 +32,7 @@ When you use the service, netcup, acting as a processor, automatically records i
 
 ### Backups
 
-Encrypted backups of the database and the uploaded files are additionally stored outside the production server with **Hetzner Online GmbH**, Industriestr. 25, D-91710 Gunzenhausen, Germany, in a data centre in Falkenstein, Germany. The backups are encrypted on our server before they are transferred (AES-256); Hetzner cannot read their content. Daily copies are kept for 30 days, monthly copies for 12 months. Hetzner acts as a processor on the basis of a data processing agreement.
+Encrypted backups of the database and the uploaded files are additionally stored outside the production server with **Hetzner Online GmbH**, Industriestr. 25, D-91710 Gunzenhausen, Germany, in a data centre in Falkenstein, Germany. The backups are encrypted on our server before they are transferred (AES-256); Hetzner cannot read their content. Daily copies are kept for 30 days, monthly copies for 12 months. Deleted data can therefore remain in the backups for up to 14 months. Hetzner acts as a processor on the basis of a data processing agreement.
 
 **Legal basis:** the legitimate interest in the availability and restorability of our service (Art. 6(1)(f) GDPR in conjunction with Art. 32 GDPR).
 
@@ -230,7 +230,7 @@ We reserve the right to update this privacy policy to reflect changes to our ser
 
   de: `# Datenschutzerklärung
 
-*Zuletzt aktualisiert: Oktober 2026*
+*Zuletzt aktualisiert: Januar 2027*
 
 ## Datenschutz auf einen Blick
 
@@ -258,7 +258,7 @@ Wenn Sie den Dienst nutzen, erfasst netcup als Auftragsverarbeiter automatisch v
 
 ### Datensicherung
 
-Verschlüsselte Sicherungen der Datenbank und der hochgeladenen Dateien werden zusätzlich außerhalb des Produktivservers bei der **Hetzner Online GmbH**, Industriestr. 25, D-91710 Gunzenhausen, Deutschland, in einem Rechenzentrum in Falkenstein (Deutschland) abgelegt. Die Sicherungen werden vor der Übertragung auf unserem Server verschlüsselt (AES-256), Hetzner kann ihren Inhalt nicht lesen. Tagesstände werden 30 Tage, Monatsstände 12 Monate aufbewahrt. Hetzner wird als Auftragsverarbeiter auf Grundlage eines Auftragsverarbeitungsvertrags tätig.
+Verschlüsselte Sicherungen der Datenbank und der hochgeladenen Dateien werden zusätzlich außerhalb des Produktivservers bei der **Hetzner Online GmbH**, Industriestr. 25, D-91710 Gunzenhausen, Deutschland, in einem Rechenzentrum in Falkenstein (Deutschland) abgelegt. Die Sicherungen werden vor der Übertragung auf unserem Server verschlüsselt (AES-256), Hetzner kann ihren Inhalt nicht lesen. Tagesstände werden 30 Tage, Monatsstände 12 Monate aufbewahrt. Gelöschte Daten können deshalb noch bis zu 14 Monate in den Sicherungen enthalten sein. Hetzner wird als Auftragsverarbeiter auf Grundlage eines Auftragsverarbeitungsvertrags tätig.
 
 **Rechtsgrundlage:** das berechtigte Interesse an der Verfügbarkeit und Wiederherstellbarkeit unseres Dienstes (Art. 6 Abs. 1 lit. f DSGVO in Verbindung mit Art. 32 DSGVO).
 
